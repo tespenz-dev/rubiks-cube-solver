@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![make.fun rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/tespenz-dev/rubiks-cube-solver/rank.svg)](h)ttps://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![make.fun reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/tespenz-dev/rubiks-cube-solver/reward.svg](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 # Rubik's Cube Solver — make.fun bounty entry
 
 Solver for the make.fun bounty **"Build the best Rubik's Cube solver, 6 December 2026"**
